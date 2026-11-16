@@ -1,7 +1,7 @@
 ---
 name: thunderfox-data-questions
-description: "Playbooks: sales changes, campaigns, clearance, routines."
-version: 2.0.0
+description: "Use for sales changes, campaigns, clearance, report picks."
+version: 2.1.0
 author: Thunderfox
 license: MIT
 metadata:

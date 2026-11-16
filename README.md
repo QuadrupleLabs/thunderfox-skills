@@ -2,7 +2,7 @@
 
 Skills that teach your AI agent how to use [Thunderfox](https://app.thunderfox.ai),
 your marketing data assistant: answering questions about your store and ads,
-managing Meta ads, and checking ad fatigue.
+the daily sales report, managing Meta ads, and checking ads for fatigue.
 
 ## Install
 
