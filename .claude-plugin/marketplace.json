@@ -1,0 +1,11 @@
+{
+  "name": "thunderfox",
+  "owner": { "name": "Thunderfox" },
+  "plugins": [
+    {
+      "name": "thunderfox",
+      "source": "./",
+      "description": "Skills for using Thunderfox, your marketing data assistant, from your own agent."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "thunderfox",
+  "description": "Skills for using Thunderfox, your marketing data assistant, from your own agent.",
+  "author": { "name": "Thunderfox" },
+  "homepage": "https://app.thunderfox.ai",
+  "license": "MIT"
+}
