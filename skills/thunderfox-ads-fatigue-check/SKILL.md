@@ -1,7 +1,7 @@
 ---
 name: thunderfox-ads-fatigue-check
 description: "Use for a daily Meta ads fatigue check across campaigns."
-version: 1.0.0
+version: 1.0.1
 author: Thunderfox
 license: MIT
 metadata:
@@ -28,7 +28,7 @@ Check active objects for declining CTR, rising CPC, frequency above 3.5, and wea
 
 ## Answer
 
-If no warning signals appear, say so in one sentence.
+If no warning signals appear, reply with exactly one sentence saying so, and nothing else: no evidence, watch items, recommendations, limits or follow-up question. The user can ask for detail.
 
 If a campaign or ad is saturated or materially fatigued, give a concise alert under 150 words:
 
