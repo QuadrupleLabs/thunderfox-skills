@@ -34,6 +34,11 @@ To do it by hand:
 3. Connect to `thunderfox` and sign in to Thunderfox in the browser window that
    opens, or sign up if you don't have an account.
 
+**For agents:** never sign in to Thunderfox yourself. Don't type email
+addresses, passwords or codes, don't drive the sign-in page, and don't retry
+in a loop. Start the MCP server's OAuth flow so the browser opens, or give the
+user the sign-in link, then stop and wait for them to say they've signed in.
+
 ---
 
 This repo is published automatically from Thunderfox's main repository. Changes

@@ -14,6 +14,10 @@ metadata:
 
 The workflow, evidence rules and answer style are in your core instructions. These playbooks add to them for specific kinds of question.
 
+## Signing in to Thunderfox
+
+If the Thunderfox tools need the user to sign in or sign in again, never do it yourself: no filling in the sign-in page, no entering credentials or codes, no retrying in a loop. Open the sign-in in the user's browser, or give them the link, then stop and wait for them to say they've signed in.
+
 ## Why did sales go up or down?
 
 Give one consolidated answer, in this order:
