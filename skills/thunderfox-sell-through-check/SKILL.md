@@ -27,6 +27,7 @@ Use the period the user names. Otherwise use the last 30 days: `timeframe="SINCE
    - `{adAccount}/ads` with `effective_status` ACTIVE, and the fields `id, name, campaign{name}, adset{name}, creative{object_story_spec, asset_feed_spec, product_set_id}`. Follow every paging cursor.
    - `{adAccount}/insights` at `level: ad` for the same period, with `ad_id, spend, actions, action_values`. Follow every paging cursor.
    - Join insights to the live ads on `ad_id`. Insight rows with no live ad are past delivery, not live exposure.
+   - Total spend, purchases and purchase value with code, over the live ads only, and report those totals.
    - If a tool saves a large response to a file, read the whole file. Don't re-request the page or rely on a truncated preview.
 3. If Meta isn't connected or its login expired, still report the inventory risks, say the ad exposure couldn't be checked, and share `get_connect_link(provider="meta", intent="connect" | "renew")`. Never report a finished check without either Meta evidence or that limitation.
 
