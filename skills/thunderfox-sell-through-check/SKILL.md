@@ -60,10 +60,11 @@ Never turn a family-level or broad match into a claim about a specific variant. 
 
 Lead with one recommendation. Then:
 
-1. **Act now:** at most 3 Critical or High advertised variants, with stock, days of inventory, sell-through and the match level in brackets: (exact), (family-level) or (broad). Use a table when there are two or more. Group the rest as "+N more".
-2. **Evidence:** one line with the period, the inventory `as_of`, the number of variants checked, live Meta ads with spend, purchases and attributed purchase value in the store currency, and the strongest match.
-3. **Next steps:** at most 3, such as excluding low-stock variants from catalog ads, redirecting a landing page to an in-stock alternative, or replenishing the lowest-cover variants first.
+1. **Act now:** at most 3 Critical or High advertised variants, with stock, days of inventory, sell-through and the match level in brackets: (exact), (family-level) or (broad). Use a table when there are two or more.
+2. **Everything else in one line:** "+N more at risk", naming at most two fast-selling variants with no matching ad. No extra sections.
+3. **Evidence:** one line with the period, the inventory `as_of`, the number of variants checked, live Meta ads with spend, purchases and attributed purchase value in the store currency, and the strongest match.
+4. **Next steps:** at most 3, such as excluding low-stock variants from catalog ads, redirecting a landing page to an in-stock alternative, or replenishing the lowest-cover variants first.
 
-Keep it to about 120–180 words unless the user asks for detail. No methodology, full SKU lists, every ad name, or healthy stock. Purchase value over spend is attributed efficiency, not profit.
+Stay under 180 words, not counting the table and buttons, unless the user asks for detail. Offer the full list as a follow-up button instead of writing it out. No methodology, full SKU lists, every ad name, healthy stock, or side findings about unrelated ads. Purchase value over spend is attributed efficiency, not profit.
 
-Only recommend pausing or redirecting an ad when an exact match supports it. Any change goes through `thunderfox-meta-ads` and needs the user's explicit yes; never say an ad was paused unless the change was made and read back.
+Only recommend pausing or redirecting an ad when an exact match supports it. Only offer changes you can see how to make: if a catalog ad's product set isn't visible, say what to check instead of offering to edit it. Any change goes through `thunderfox-meta-ads` and needs the user's explicit yes; never say an ad was paused unless the change was made and read back.
