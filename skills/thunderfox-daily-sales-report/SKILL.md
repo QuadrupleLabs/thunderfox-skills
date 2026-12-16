@@ -1,7 +1,7 @@
 ---
 name: thunderfox-daily-sales-report
 description: "Use for a daily sales report or yesterday's store numbers."
-version: 1.0.0
+version: 1.0.1
 author: Thunderfox
 license: MIT
 metadata:
@@ -16,11 +16,11 @@ Use when someone asks for the daily sales report, or how the store did yesterday
 
 ## Store and currency
 
-First call `get_store_info` and read the store name, `currency_code` and `iana_timezone`. The account `currency_code` is authoritative. For every monetary metric, display and label the account `currency_code` only. Never display, inherit or preserve a row-level or provider `currency_code` that conflicts with the shop currency, and do not convert or guess an exchange rate.
+First call `mcp__thunderfox__get_store_info` and read the store name, `currency_code` and `iana_timezone`. The account `currency_code` is authoritative. For every monetary metric, display and label the account `currency_code` only. Never display, inherit or preserve a row-level or provider `currency_code` that conflicts with the shop currency, and do not convert or guess an exchange rate.
 
 ## Data
 
-Fetch yesterday's numbers with `get_data(dataset_id=64, timeframe="YESTERDAY")` (Sales Performance over Time). If the result is empty or unavailable, give a concise notice saying yesterday's report is unavailable and why, instead of the report. Never estimate missing numbers.
+Fetch yesterday's numbers with `mcp__thunderfox__get_data(dataset_id=64, timeframe="YESTERDAY")` (Sales Performance over Time). If the result is empty or unavailable, give a concise notice saying yesterday's report is unavailable and why, instead of the report. Never estimate missing numbers.
 
 Use the returned `total_ad_spend` field for Ad Spend; do not sum or substitute another report's ad-spend rows. Calculate:
 

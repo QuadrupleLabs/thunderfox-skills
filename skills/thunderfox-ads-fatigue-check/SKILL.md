@@ -1,7 +1,7 @@
 ---
 name: thunderfox-ads-fatigue-check
 description: "Use for a daily Meta ads fatigue check across campaigns."
-version: 1.0.1
+version: 1.0.2
 author: Thunderfox
 license: MIT
 metadata:
@@ -16,11 +16,11 @@ Use when someone asks to check their Facebook or Meta ads for fatigue or saturat
 
 ## Read only
 
-Use the connected Facebook Ads account through the `meta_ads` tool with GET calls only. No POST or DELETE, and no budget, pause, audience or creative changes. If Facebook Ads isn't connected or the login has expired, say so and stop.
+Use the connected Facebook Ads account through the `mcp__thunderfox__meta_ads` tool with GET calls only. No POST or DELETE, and no budget, pause, audience or creative changes. If Facebook Ads isn't connected or the login has expired, say so and stop.
 
 ## Gather
 
-Call `get_store_info` and use the store timezone. Read the ad account currency and report money in it. Walk the live hierarchy in this order: campaigns, ad sets, ads, creatives. At every level check both `status` and `effective_status`, follow every paging cursor, and keep the parent-child mapping. Compare the latest 7 complete local-calendar days with the preceding 7 complete days.
+Call `mcp__thunderfox__get_store_info` and use the store timezone. Read the ad account currency and report money in it. Walk the live hierarchy in this order: campaigns, ad sets, ads, creatives. At every level check both `status` and `effective_status`, follow every paging cursor, and keep the parent-child mapping. Compare the latest 7 complete local-calendar days with the preceding 7 complete days.
 
 ## Signals
 
